@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Football Hub | Live Scores</title>
+    <link rel="stylesheet" href="football.css">
+</head>
+
+<body>
+
+    <header class="navbar">
+        <a href="#" class="logo">FOOTBALL<span>HUB</span></a>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#scores">Live Scores</a>
+            <a href="#fixtures">Fixtures</a>
+            <a href="#teams">Teams</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <section class="hero" id="home">
+            <div class="hero-content">
+                <p class="tagline">THE HOME OF FOOTBALL</p>
+                <h1>FOOTBALL<br><span>NEVER STOPS.</span></h1>
+                <p>
+                    Follow your favourite teams.
+                    Get match scores, fixtures and football updates.
+                </p>
+                <a href="#scores" class="main-btn">VIEW LIVE SCORES</a>
+            </div>
+        </section>
+
+        <section class="dashboard">
+
+            <div class="section-heading" id="scores">
+                <div>
+                    <p class="tagline">MATCH CENTRE</p>
+                    <h2>Football Scores</h2>
+                </div>
+
+                <button id="refreshBtn" class="refresh-btn">
+                    ↻ Refresh Scores
+                </button>
+            </div>
+
+            <div class="score-status">
+                <span class="live-dot"></span>
+                <span id="statusText">Loading matches...</span>
+                <span id="lastUpdated"></span>
+            </div>
+
+            <div class="filters">
+                <button class="filter active" data-filter="ALL">All</button>
+                <button class="filter" data-filter="LIVE">Live</button>
+                <button class="filter" data-filter="SCHEDULED">Finished</button>
+                <button class="filter" data-filter="FINISHED">Upcoming</button>
+            </div>
+
+            <div id="matches" class="matches-grid">
+                <p class="loading">Loading football matches...</p>
+            </div>
+
+        </section>
+
+        <section class="fixtures-section" id="fixtures">
+            <p class="tagline">YOUR FOOTBALL WORLD</p>
+            <h2>Football Highlights</h2>
+
+            <div class="highlights">
+                <div class="highlight-card">
+                    <span>01</span>
+                    <h3>Live Football</h3>
+                    <p>Follow match scores and results.</p>
+                </div>
+
+                <div class="highlight-card">
+                    <span>02</span>
+                    <h3>Upcoming Fixtures</h3>
+                    <p>See which teams are playing next.</p>
+                </div>
+
+                <div class="highlight-card">
+                    <span>03</span>
+                    <h3>Football Teams</h3>
+                    <p>Follow your favourite clubs.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="teams-section" id="teams">
+            <p class="tagline">BIG CLUBS. BIG FOOTBALL.</p>
+            <h2>Popular Teams</h2>
+
+            <div class="teams-grid">
+                <div class="team">🔵🔴 FC Barcelona</div>
+                <div class="team">⚪ Real Madrid</div>
+                <div class="team">🔴 Arsenal</div>
+                <div class="team">🔵 Chelsea</div>
+                <div class="team">🔴 Liverpool</div>
+                <div class="team">🔵 Manchester City</div>
+                <div class="team">🔵 PSG</div>
+                <div class="team">🔵 Lyon</div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <h2>FOOTBALL<span>HUB</span></h2>
+        <p>Your football world, all in one place.</p>
+        <p class="copyright">
+            © 2026 Football Hub. All rights reserved.
+        </p>
+    </footer>
+
+    <script src="config.js"></script>
+    <script src="football.js"></script>
+</body>
+</html>
